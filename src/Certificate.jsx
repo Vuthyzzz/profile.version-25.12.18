@@ -8,15 +8,32 @@ function Certificate() {
         <img src="/assets/as.JPG" className="w-full sm:w-[300px] md:w-[400px] lg:w-[450px] h-auto transition-transform duration-300 transform hover:scale-105 hover:shadow-xl rounded-lg" alt="Java Certificate" />
         <img src="/assets/st.JPG" className="w-full sm:w-[300px] md:w-[400px] lg:w-[450px] h-auto transition-transform duration-300 transform hover:scale-105 hover:shadow-xl rounded-lg" alt="HTML Certificate" />
       </div>
+      
+
+         <div className="flex flex-wrap justify-center gap-16 mt-16">
+        <img src="/assets/t1.jpg" className="w-full sm:w-[300px] md:w-[400px] lg:w-[450px] h-auto transition-transform duration-300 transform hover:scale-105 hover:shadow-xl rounded-lg" alt="Smart AI Certificate" />
+        <img src="/assets/t2.jpg" className="w-full sm:w-[300px] md:w-[400px] lg:w-[450px] h-auto transition-transform duration-300 transform hover:scale-105 hover:shadow-xl rounded-lg" alt="Smart AI Certificate" />
+        <img src="/assets/chiness.JPG" className="w-full sm:w-[300px] md:w-[400px] lg:w-[450px] h-auto transition-transform duration-300 transform hover:scale-105 hover:shadow-xl rounded-lg" alt="WordPress Certificate" />
+        
+      </div>
 
 
       <div className="flex flex-wrap justify-center gap-16 mt-16">
         <img src="/assets/hv.JPG" className="w-full sm:w-[300px] md:w-[400px] lg:w-[450px] h-auto transition-transform duration-300 transform hover:scale-105 hover:shadow-xl rounded-lg" alt="Smart AI Certificate" />
-        <img src="/assets/chiness.JPG" className="w-full sm:w-[300px] md:w-[400px] lg:w-[450px] h-auto transition-transform duration-300 transform hover:scale-105 hover:shadow-xl rounded-lg" alt="Smart AI Certificate" />
+        <img src="/assets/oci2.png" className="w-full sm:w-[300px] md:w-[400px] lg:w-[450px] h-auto transition-transform duration-300 transform hover:scale-105 hover:shadow-xl rounded-lg" alt="Smart AI Certificate" />
         <img src="/assets/vuthy.png" className="w-full sm:w-[300px] md:w-[400px] lg:w-[450px] h-auto transition-transform duration-300 transform hover:scale-105 hover:shadow-xl rounded-lg" alt="WordPress Certificate" />
         
-        
       </div>
+
+
+<div className="flex flex-wrap justify-center gap-16 mt-16">
+        
+        <img src="/assets/etec.jpg" className="w-full sm:w-[300px] md:w-[400px] lg:w-[450px] h-auto transition-transform duration-300 transform hover:scale-105 hover:shadow-xl rounded-lg" alt="WordPress Certificate" />
+    
+      </div>
+     
+
+
       <div className="flex flex-wrap justify-center gap-16 mt-16">
         <img src="/assets/api2.png" className="w-full sm:w-[300px] md:w-[400px] lg:w-[450px] h-auto transition-transform duration-300 transform hover:scale-105 hover:shadow-xl rounded-lg" alt="Smart AI Certificate" />
         <img src="/assets/api3.png" className="w-full sm:w-[300px] md:w-[400px] lg:w-[450px] h-auto transition-transform duration-300 transform hover:scale-105 hover:shadow-xl rounded-lg" alt="Smart AI Certificate" />
@@ -50,7 +67,8 @@ function Certificate() {
         <img src="/assets/webchat.png" className="w-full sm:w-[300px] md:w-[400px] lg:w-[450px] h-auto transition-transform duration-300 transform hover:scale-105 hover:shadow-xl rounded-lg" alt="Web Chat Certificate" />
         <img src="/assets/xx.png" className="w-full sm:w-[300px] md:w-[400px] lg:w-[450px] h-auto transition-transform duration-300 transform hover:scale-105 hover:shadow-xl rounded-lg" alt="Smart AI Certificate" />
       </div>
-     
+
+      
 
 
        
