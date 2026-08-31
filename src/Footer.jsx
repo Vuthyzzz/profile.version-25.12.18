@@ -7,7 +7,7 @@ function Footer() {
 
        
         <div className="text-center md:text-left">
-          <h2 className="text-2xl font-semibold mb-2">IT Developer</h2>
+          <h2 className="text-2xl font-semibold mb-2">IT Developer Test Edit the code</h2>
           <p className="text-gray-400 w-100">
             Passionate web & software developer. Creating responsive, modern apps using React, Node.js, and more.
           </p>
